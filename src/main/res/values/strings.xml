@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My</string>
+    <string name="title_activity_animated_splash_screen">AnimatedSplashScreen</string>
+    <string name="title_activity_video_utils">VideoUtils</string>
+    <string name="title_activity_category_row">CategoryRow</string>
+    <string name="title_activity_front_preview">FrontPreview</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_player_screen">PlayerScreen</string>
+    <string name="title_activity_video_card">VideoCard</string>
+</resources>
