@@ -4,6 +4,7 @@ App runOpen project in Android Studio Sync Gradle
  Connect device/phone
  Click Run
 2.Features
+Splash Screen
  TV Grid UI
  search option
  D-pad Navigation
