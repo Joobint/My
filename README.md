@@ -18,5 +18,4 @@ Released player in onDestroy()
 3 Tested on
 Android Phone
 Low RAM device
-
- 
+devices internet on (phone and others)
