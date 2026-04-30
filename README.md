@@ -19,3 +19,4 @@ Released player in onDestroy()
 Android Phone
 Low RAM device
 devices internet on (phone and others)
+json using github repo use data
